@@ -1,1 +1,2 @@
-Hello Git! 这是我的第一个版本库
+Git is a version control system.
+Git is free software.
